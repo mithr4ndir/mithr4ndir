@@ -33,6 +33,6 @@ I love stargazing (Celestron PowerSeeker 127EQ). LOTR, Star Wars, and the slow c
 
 ## 📫 Reach me
 
-📧 **naerois** at **gmail** dot **com** • 📂 **[quasarlab-portfolio](https://github.com/mithr4ndir/quasarlab-portfolio)**
+📧 **naerois** at **gmail** dot **com** • 💼 **[LinkedIn](https://www.linkedin.com/in/chris-ladino-93654254/)** • 📂 **[quasarlab-portfolio](https://github.com/mithr4ndir/quasarlab-portfolio)**
 
 > *"All we have to decide is what to do with the time that is given us."*
