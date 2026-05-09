@@ -29,7 +29,7 @@ Contributions to scientific Python tooling for survey and time-domain astronomy:
 
 ## 🌟 Off the keyboard
 
-Stargazer (Celestron 120mm). LOTR, Star Wars, and the slow craft of building durable systems.
+I love stargazing (Celestron PowerSeeker 127EQ). LOTR, Star Wars, and the slow craft of building durable systems.
 
 ## 📫 Reach me
 
