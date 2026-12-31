@@ -9,6 +9,7 @@ Certifications: CCNA, MCITP, MCSE, VCP5-DCV.
 ## 🌌 Featured: Quasarlab (homelab, fully IaC)
 
 - **🪐 [quasarlab-portfolio](https://github.com/mithr4ndir/quasarlab-portfolio):** the flagship repo. Architecture, design decisions, runbooks, and field reports across the whole lab. Start here.
+- **📖 [docs.herro.me](https://docs.herro.me/?utm_campaign=github-profile):** the docs site. Incident reports, runbooks, and decision records from running the lab.
 - **☸️ [k8s-argocd](https://github.com/mithr4ndir/k8s-argocd):** GitOps for the cluster. ArgoCD applications, Helm rendered via Kustomize, ESO + 1Password for secrets.
 - **🌍 [terraform-quasarlab](https://github.com/mithr4ndir/terraform-quasarlab):** VM, network, and service provisioning on Proxmox plus the edge.
 - **🤖 [ansible-quasarlab](https://github.com/mithr4ndir/ansible-quasarlab):** configuration management, dynamic Proxmox inventory, OS baselines, patching playbooks.
@@ -33,7 +34,7 @@ I love stargazing (Celestron PowerSeeker 127EQ). LOTR, Star Wars, and the slow c
 
 ## 📫 Reach me
 
-📧 **naerois** at **gmail** dot **com** • 💼 **[LinkedIn](https://www.linkedin.com/in/chris-ladino-93654254/)** • 📂 **[quasarlab-portfolio](https://github.com/mithr4ndir/quasarlab-portfolio)**
+📧 **naerois** at **gmail** dot **com** • 💼 **[LinkedIn](https://www.linkedin.com/in/chris-ladino-93654254/)** • 📂 **[quasarlab-portfolio](https://github.com/mithr4ndir/quasarlab-portfolio)** • 📖 **[docs.herro.me](https://docs.herro.me/?utm_campaign=github-profile)**
 
 > *"All we have to decide is what to do with the time that is given us."*
 
